@@ -1,0 +1,702 @@
+[
+  {
+    "id": "desert",
+    "group": "planets",
+    "file": "planets/desert.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "frozen",
+    "group": "planets",
+    "file": "planets/frozen.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "glacier",
+    "group": "planets",
+    "file": "planets/glacier.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "gold-giant",
+    "group": "planets",
+    "file": "planets/gold-giant.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "industrial",
+    "group": "planets",
+    "file": "planets/industrial.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "jungle",
+    "group": "planets",
+    "file": "planets/jungle.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "moon-crater",
+    "group": "planets",
+    "file": "planets/moon-crater.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "moon-ice",
+    "group": "planets",
+    "file": "planets/moon-ice.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "moon-obsidian",
+    "group": "planets",
+    "file": "planets/moon-obsidian.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "moon-rock",
+    "group": "planets",
+    "file": "planets/moon-rock.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "ocean",
+    "group": "planets",
+    "file": "planets/ocean.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "rust",
+    "group": "planets",
+    "file": "planets/rust.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "storm-giant",
+    "group": "planets",
+    "file": "planets/storm-giant.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "terra",
+    "group": "planets",
+    "file": "planets/terra.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "violet-giant",
+    "group": "planets",
+    "file": "planets/violet-giant.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "volcanic",
+    "group": "planets",
+    "file": "planets/volcanic.webp",
+    "width": 302,
+    "height": 302
+  },
+  {
+    "id": "pilot-01",
+    "group": "avatars",
+    "file": "avatars/pilot-01.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-02",
+    "group": "avatars",
+    "file": "avatars/pilot-02.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-03",
+    "group": "avatars",
+    "file": "avatars/pilot-03.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-04",
+    "group": "avatars",
+    "file": "avatars/pilot-04.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-05",
+    "group": "avatars",
+    "file": "avatars/pilot-05.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-06",
+    "group": "avatars",
+    "file": "avatars/pilot-06.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-07",
+    "group": "avatars",
+    "file": "avatars/pilot-07.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-08",
+    "group": "avatars",
+    "file": "avatars/pilot-08.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-09",
+    "group": "avatars",
+    "file": "avatars/pilot-09.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-10",
+    "group": "avatars",
+    "file": "avatars/pilot-10.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-11",
+    "group": "avatars",
+    "file": "avatars/pilot-11.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-12",
+    "group": "avatars",
+    "file": "avatars/pilot-12.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-13",
+    "group": "avatars",
+    "file": "avatars/pilot-13.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-14",
+    "group": "avatars",
+    "file": "avatars/pilot-14.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-15",
+    "group": "avatars",
+    "file": "avatars/pilot-15.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "pilot-16",
+    "group": "avatars",
+    "file": "avatars/pilot-16.webp",
+    "width": 306,
+    "height": 306
+  },
+  {
+    "id": "beacon",
+    "group": "alliances",
+    "file": "alliances/beacon.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "citadel",
+    "group": "alliances",
+    "file": "alliances/citadel.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "lion",
+    "group": "alliances",
+    "file": "alliances/lion.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "orbits",
+    "group": "alliances",
+    "file": "alliances/orbits.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "phoenix",
+    "group": "alliances",
+    "file": "alliances/phoenix.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "scorpion",
+    "group": "alliances",
+    "file": "alliances/scorpion.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "spear",
+    "group": "alliances",
+    "file": "alliances/spear.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "triad",
+    "group": "alliances",
+    "file": "alliances/triad.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "wolf",
+    "group": "alliances",
+    "file": "alliances/wolf.webp",
+    "width": 442,
+    "height": 442
+  },
+  {
+    "id": "academy",
+    "group": "banners",
+    "file": "banners/academy.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "alliance",
+    "group": "banners",
+    "file": "banners/alliance.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "command",
+    "group": "banners",
+    "file": "banners/command.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "defense",
+    "group": "banners",
+    "file": "banners/defense.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "economy",
+    "group": "banners",
+    "file": "banners/economy.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "empire",
+    "group": "banners",
+    "file": "banners/empire.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "fleet",
+    "group": "banners",
+    "file": "banners/fleet.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "galaxy",
+    "group": "banners",
+    "file": "banners/galaxy.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "mining",
+    "group": "banners",
+    "file": "banners/mining.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "research",
+    "group": "banners",
+    "file": "banners/research.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "shipyard",
+    "group": "banners",
+    "file": "banners/shipyard.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "trade",
+    "group": "banners",
+    "file": "banners/trade.webp",
+    "width": 1536,
+    "height": 250
+  },
+  {
+    "id": "lobby",
+    "group": "backgrounds",
+    "file": "backgrounds/lobby.webp",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "id": "orion",
+    "group": "backgrounds",
+    "file": "backgrounds/orion.webp",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "id": "starmap",
+    "group": "backgrounds",
+    "file": "backgrounds/starmap.webp",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "id": "academy",
+    "group": "resources",
+    "file": "resources/academy.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "asteroids",
+    "group": "resources",
+    "file": "resources/asteroids.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "crystal",
+    "group": "resources",
+    "file": "resources/crystal.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "dark-matter",
+    "group": "resources",
+    "file": "resources/dark-matter.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "debris",
+    "group": "resources",
+    "file": "resources/debris.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "deuterium",
+    "group": "resources",
+    "file": "resources/deuterium.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "energy",
+    "group": "resources",
+    "file": "resources/energy.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "metal",
+    "group": "resources",
+    "file": "resources/metal.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "sun",
+    "group": "resources",
+    "file": "resources/sun.webp",
+    "width": 448,
+    "height": 448
+  },
+  {
+    "id": "academy",
+    "group": "icons",
+    "file": "icons/academy.svg"
+  },
+  {
+    "id": "alliance",
+    "group": "icons",
+    "file": "icons/alliance.svg"
+  },
+  {
+    "id": "asteroid",
+    "group": "icons",
+    "file": "icons/asteroid.svg"
+  },
+  {
+    "id": "attack",
+    "group": "icons",
+    "file": "icons/attack.svg"
+  },
+  {
+    "id": "build",
+    "group": "icons",
+    "file": "icons/build.svg"
+  },
+  {
+    "id": "chat",
+    "group": "icons",
+    "file": "icons/chat.svg"
+  },
+  {
+    "id": "check",
+    "group": "icons",
+    "file": "icons/check.svg"
+  },
+  {
+    "id": "clock",
+    "group": "icons",
+    "file": "icons/clock.svg"
+  },
+  {
+    "id": "close",
+    "group": "icons",
+    "file": "icons/close.svg"
+  },
+  {
+    "id": "collect",
+    "group": "icons",
+    "file": "icons/collect.svg"
+  },
+  {
+    "id": "defense",
+    "group": "icons",
+    "file": "icons/defense.svg"
+  },
+  {
+    "id": "distribute",
+    "group": "icons",
+    "file": "icons/distribute.svg"
+  },
+  {
+    "id": "down",
+    "group": "icons",
+    "file": "icons/down.svg"
+  },
+  {
+    "id": "economy",
+    "group": "icons",
+    "file": "icons/economy.svg"
+  },
+  {
+    "id": "empire",
+    "group": "icons",
+    "file": "icons/empire.svg"
+  },
+  {
+    "id": "energy",
+    "group": "icons",
+    "file": "icons/energy.svg"
+  },
+  {
+    "id": "events",
+    "group": "icons",
+    "file": "icons/events.svg"
+  },
+  {
+    "id": "expedition",
+    "group": "icons",
+    "file": "icons/expedition.svg"
+  },
+  {
+    "id": "fleet",
+    "group": "icons",
+    "file": "icons/fleet.svg"
+  },
+  {
+    "id": "home",
+    "group": "icons",
+    "file": "icons/home.svg"
+  },
+  {
+    "id": "left",
+    "group": "icons",
+    "file": "icons/left.svg"
+  },
+  {
+    "id": "lock",
+    "group": "icons",
+    "file": "icons/lock.svg"
+  },
+  {
+    "id": "mail",
+    "group": "icons",
+    "file": "icons/mail.svg"
+  },
+  {
+    "id": "minus",
+    "group": "icons",
+    "file": "icons/minus.svg"
+  },
+  {
+    "id": "moon",
+    "group": "icons",
+    "file": "icons/moon.svg"
+  },
+  {
+    "id": "officer",
+    "group": "icons",
+    "file": "icons/officer.svg"
+  },
+  {
+    "id": "phalanx",
+    "group": "icons",
+    "file": "icons/phalanx.svg"
+  },
+  {
+    "id": "planet",
+    "group": "icons",
+    "file": "icons/planet.svg"
+  },
+  {
+    "id": "plus",
+    "group": "icons",
+    "file": "icons/plus.svg"
+  },
+  {
+    "id": "queue",
+    "group": "icons",
+    "file": "icons/queue.svg"
+  },
+  {
+    "id": "ranks",
+    "group": "icons",
+    "file": "icons/ranks.svg"
+  },
+  {
+    "id": "report",
+    "group": "icons",
+    "file": "icons/report.svg"
+  },
+  {
+    "id": "research",
+    "group": "icons",
+    "file": "icons/research.svg"
+  },
+  {
+    "id": "return",
+    "group": "icons",
+    "file": "icons/return.svg"
+  },
+  {
+    "id": "right",
+    "group": "icons",
+    "file": "icons/right.svg"
+  },
+  {
+    "id": "scan",
+    "group": "icons",
+    "file": "icons/scan.svg"
+  },
+  {
+    "id": "search",
+    "group": "icons",
+    "file": "icons/search.svg"
+  },
+  {
+    "id": "settings",
+    "group": "icons",
+    "file": "icons/settings.svg"
+  },
+  {
+    "id": "shipyard",
+    "group": "icons",
+    "file": "icons/shipyard.svg"
+  },
+  {
+    "id": "star",
+    "group": "icons",
+    "file": "icons/star.svg"
+  },
+  {
+    "id": "support",
+    "group": "icons",
+    "file": "icons/support.svg"
+  },
+  {
+    "id": "trade",
+    "group": "icons",
+    "file": "icons/trade.svg"
+  },
+  {
+    "id": "transport",
+    "group": "icons",
+    "file": "icons/transport.svg"
+  },
+  {
+    "id": "tree",
+    "group": "icons",
+    "file": "icons/tree.svg"
+  },
+  {
+    "id": "up",
+    "group": "icons",
+    "file": "icons/up.svg"
+  },
+  {
+    "id": "upgrade",
+    "group": "icons",
+    "file": "icons/upgrade.svg"
+  },
+  {
+    "id": "user",
+    "group": "icons",
+    "file": "icons/user.svg"
+  },
+  {
+    "id": "warning",
+    "group": "icons",
+    "file": "icons/warning.svg"
+  },
+  {
+    "id": "oxide",
+    "group": "brand",
+    "file": "brand/oxide.svg"
+  }
+]
